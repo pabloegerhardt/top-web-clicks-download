@@ -1,6 +1,6 @@
 # Top Web Clicks World — download oficial
 
-Página oficial de download do **Top Web Clicks World**, aplicativo de taps para celular Android criado por Pablo.
+Página oficial de download do **Top Web Clicks World**, aplicativo de taps para celular Android criado por Pablo. A hospedagem é feita pelos próprios jogadores: cada aparelho online guarda e repassa cópias assinadas, e o Top Taps online só fica online enquanto houver jogador online e sincronizado.
 
 ## Baixar
 
@@ -8,7 +8,7 @@ Abra a página de download e toque em **Baixar o aplicativo**:
 
 https://pabloegerhardt.github.io/top-web-clicks-download/
 
-O arquivo baixado é o `TopWebClicksWorld.apk` (versão 1.3.3), que fica neste repositório ao lado da página, junto do `update.json` usado pelo atualizador dentro do aplicativo.
+O arquivo baixado é o `TopWebClicksWorld.apk` (versão 2.0.0), que fica neste repositório ao lado da página, junto do `update.json` usado pelo atualizador dentro do aplicativo.
 
 ## Como instalar no Android
 
