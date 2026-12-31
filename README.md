@@ -8,7 +8,7 @@ Abra a página de download e toque em **Baixar o aplicativo**:
 
 https://pabloegerhardt.github.io/top-web-clicks-download/
 
-O arquivo baixado é o `TopWebClicksWorld.apk`, que fica neste repositório ao lado da página.
+O arquivo baixado é o `TopWebClicksWorld.apk` (versão 1.3.3), que fica neste repositório ao lado da página, junto do `update.json` usado pelo atualizador dentro do aplicativo.
 
 ## Como instalar no Android
 
@@ -21,6 +21,6 @@ O arquivo baixado é o `TopWebClicksWorld.apk`, que fica neste repositório ao l
 
 - Baixe somente por esta página. Não instale cópias de outros sites, links encurtados ou arquivos recebidos de desconhecidos.
 - Se o arquivo for aberto de dentro de uma conversa, o Android pode não mostrar o Instalador de pacotes na lista "Abrir com". Nesse caso, baixe pela página no navegador e abra o arquivo em **Downloads**.
-- Este repositório contém somente a página de download, o ícone e o APK. O código-fonte do projeto não fica aqui.
+- Este repositório contém somente a página de download, o ícone, o APK e o manifesto de atualização (`update.json`). O código-fonte do projeto não fica aqui.
 
 Top Web Clicks World é um projeto independente, sem ligação com o TikTok.
